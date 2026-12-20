@@ -41,7 +41,7 @@ stdenv.mkDerivation rec {
 
   cmakeFlags = [
     (lib.cmakeBool "USE_LEGACY_QHULL_STREAM" false)
-    (lib.cmakeBool "DINSTALL_DOCUMENTATION" false)
+    (lib.cmakeBool "INSTALL_DOCUMENTATION" false)
   ];
 
   doCheck = true;
